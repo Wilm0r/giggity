@@ -1,0 +1,16 @@
+{
+	"version": 2026121300,
+	"url": "https://pretalx.com/fossgis2027/schedule/export/schedule.xml",
+	"title": "FOSSGIS-Konferenz 2027",
+	"start": "2027-03-09",
+	"end": "2027-03-13",
+	"timezone": "Europe/Berlin",
+	"metadata": {
+		"links": [
+			{
+				"url": "https://www.fossgis-konferenz.de/2027/",
+				"title": "Website"
+			}
+		]
+	}
+}
