@@ -23,6 +23,7 @@
 	<string name="speakers">Sprecher:</string>
 	<string name="track">Track:</string>
 	<string name="remind_me">An Veranstaltung erinnern</string>
+	<string name="open_event_link">Webseite der Veranstaltung öffnen</string>
 	<string name="overlap">Überschneidung mit</string>
 	<string name="links_header">Links:</string>
 	<string name="hide_what">Verstecken...</string>

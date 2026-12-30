@@ -20,6 +20,7 @@
 	<string name="speakers">Conférenciers :</string>
 	<string name="track">Thème :</string>
 	<string name="remind_me">Rappel</string>
+	<string name="open_event_link">Ouvrir la page web de l'événement</string>
 	<string name="overlap">En conflit avec</string>
 	<string name="links_header">Liens :</string>
 	<string name="hide_what">Cacher...</string>

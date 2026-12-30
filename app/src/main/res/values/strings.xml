@@ -31,6 +31,7 @@
 	<string name="speakers">Speakers:</string>
 	<string name="track">Track:</string>
 	<string name="remind_me">Remind me</string>
+	<string name="open_event_link">Open event web page</string>
 	<string name="overlap">Overlaps with</string>
 	<string name="links_header">Links:</string>
 	<string name="hide_what">Hide...</string>
