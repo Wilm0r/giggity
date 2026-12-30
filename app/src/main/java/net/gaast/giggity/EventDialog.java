@@ -266,6 +266,12 @@ public class EventDialog extends FrameLayout {
 			}
 		});
 
+		ImageButton webLinkButton;
+		if (item_.getWebLink() != null) {
+			webLinkButton = new WebLinkButton(ctx_);
+			bottomBox.addView(webLinkButton, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, 0));
+		}
+
 		ImageButton shareButton= new ShareButton(ctx_);
 		bottomBox.addView(shareButton, new LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, 0));
 
@@ -342,6 +348,28 @@ public class EventDialog extends FrameLayout {
 		@Override
 		public void onClick(View v) {
 			Uri uri = Uri.parse(link.getUrl());
+			Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+			intent.addCategory(Intent.CATEGORY_BROWSABLE);
+			ctx_.startActivity(intent);
+		}
+	}
+
+	private class WebLinkButton extends ImageButton implements ImageButton.OnClickListener {
+		public WebLinkButton(Context context) {
+			super(context);
+			setImageResource(android.R.drawable.ic_menu_set_as);
+			setContentDescription(getResources().getString(R.string.open_event_link));
+			app_.setPadding(this, 0, 0, 0, 0);
+			setOnClickListener(this);
+			setBackgroundResource(android.R.color.transparent);
+		}
+
+		@Override
+		public void onClick(View v) {
+			String url = item_.getWebLink();
+			if (!url.matches("^[a-z]+:.*$"))
+				url = "http://" + url;
+			Uri uri = Uri.parse(url);
 			Intent intent = new Intent(Intent.ACTION_VIEW, uri);
 			intent.addCategory(Intent.CATEGORY_BROWSABLE);
 			ctx_.startActivity(intent);

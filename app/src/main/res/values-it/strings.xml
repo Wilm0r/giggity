@@ -22,6 +22,7 @@
 	<string name="speakers">Relatori:</string>
 	<string name="track">Tema:</string>
 	<string name="remind_me">Ricordami</string>
+	<string name="open_event_link">Apri pagina web dell\'evento</string>
 	<string name="overlap">Eventi sovrapposti</string>
 	<string name="links_header">Links:</string>
 	<string name="hide_what">Nascondi...</string>
